@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Arepas Rellenas - La Casa de la Arepa</title>
+  <meta name="description" content="Menú de arepas rellenas, pedidos y contacto">
+  <style>
+    img.fixed{
+      width: 200px;
+      height: 200px;
+      object-fit: cover; /* tamaño fijoevita demormación recortando */
+    }
+     </style>
+</head>
+ <body>
+      <div> 
+      <div0>
+      </div>
+     </body>
+     </html>
+  </style>
+  <style>
+    :root{
+      --bg:#fff7ec; --card:#f7ab64; --accent:#f85413; --muted:#7a6b5a; --glass: rgba(255,255,255,0.7);
+      --shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,var(--bg),#fff); color:#2b2b2b}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;background:transparent}
+    .brand{display:flex;gap:14px;align-items:center}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted)}
+     
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:36px 28px;align-items:center}
+    .hero-card{background:var(--card);border-radius:16px;padding:26px;box-shadow:var(--shadow)}
+    .hero h2{font-size:28px;margin:0 0 8px}
+    .cta{display:inline-block;margin-top:12px;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    .arepas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:22px}
+    .arepa{background:var(--card);border-radius:12px;padding:12px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+    .thumb{width:84px;height:84px;border-radius:10px;flex:0 0 84px;display:grid;place-items:center;background:linear-gradient(180deg,#fff2e0,#ffe6cc);overflow:hidden}
+    .thumb svg{width:78px;height:78px}
+    .info h3{margin:0;font-size:16px}
+    .info p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    .price{margin-left:auto;font-weight:700;color:var(--accent)}
+
+    .filters{display:flex;gap:10px;padding:0 28px 18px}
+    .chip{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;cursor:pointer}
+
+    footer{padding:20px 28px;color:var(--muted);font-size:14px}
+
+    /* Modal pedido */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);z-index:30}
+    .modal.open{display:flex}
+    .modal-content{background:white;padding:20px;border-radius:12px;width:96%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,0.2)}
+    label{display:block;font-size:13px;margin-top:10px;color:#1100fa}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e2dd;margin-top:6px}
+    .row{display:flex;gap:10px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+    .btn.primary{background:var(--accent);color:rgb(72, 255, 0)}
+    .btn.ghost{background:transparent;border:1px solid #ca7915}
+
+    /* responsive */
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero h2{font-size:22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" </div>
+               <image class="fixed" src="logo.jpg" alt="imagen de venta" style="width: 20; height: 20; border-radius: 10; object-fit: cover;"> 
+      <div>
+        <h1>Rellena2</h1>
+        <p class="lead">Arepas rellenas artesanales - entrega en toda la ciudad</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#menu" style="text-decoration:none;color:var(--muted);font: weight 100px;">Menú tradicional</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <h2>Rellena2 — porque la mejor parte esta dentro</h2>
+      <p class="lead">Prueba nuestras arepas con combinaciones clásicas y creaciones únicas: sabores que explotan tu paladar y más.</p>
+      <p style="margin-top:14px">Ingredientes frescos, masa hecha a mano y amor en cada bocado. ¿Listo para ordenar?</p>
+      <a class="cta" id="open-order">Hacer pedido</a>
+      <div style="margin-top:18px;color:var(--muted);font-size:14px">Abierto hoy — Entregas 1:00 PM - 8:30 PM</div>
+    </div>
+
+    <aside style="display:flex;flex-direction:column;gap:12px">
+      <div class="hero-card">
+        <h3 style="margin:0">Arepa del día</h3>
+        <p class="lead" style="margin:6px 0">Arepa rellena de carne desmechada, queso costeño y pico de gallo.</p>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+          <div style="font-weight:800">$8.000</div>
+          <div style="font-size:13px;color:var(--muted)">Entrega 30-45 min</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h4 style="margin:0">Promoción</h4>
+        <p style="margin:6px 0;color:var(--muted)">2 Arepas medianas + bebida por $18.000</p>
+      </div>
+    </aside>
+  </section>
+
+  <section id="menu">
+    <div class="filters">
+      <div class="chip" data-filter="all">Todos</div>
+      <div class="chip" data-filter="carne">Carne</div>
+      <div class="chip" data-filter="pollo">Pollo</div>
+      <div class="chip" data-filter="queso">Queso</div>
+      <div class="chip" data-filter="veg">Veggie</div>
+    </div>
+    <div class="arepas-grid" id="grid">
+      <!-- Arepa 1 -->
+      <article class="arepa" data-cat="carne">
+        <div class="info"><h3>Arepa Desmechada</h3><p> carne jugosa, queso costeño, salsa criolla.</p></div>
+      <img class="fixed" src="crne.jpg" alt="imagen de venta" style="width: 70; height: 70; border-radius: 30; object-fit: cover;"> 
+        <div class="price">$8.000</div>
+      </article>
+
+      <!-- Arepa 2 -->
+      <article class="arepa" data-cat="pollo">       
+        <div class="info"><h3>Arepa Pollo</h3><p>Pollo glaseado, queso cheddar, cebolla caramelizada.</p></div>
+      <img class="fixed" src="pollo.jpg" alt="imagen de venta" style="width: 20; height: 20; border-radius: 30; object-fit: cover;"> 
+        <div class="price">$8.000</div>
+      </article>
+
+      <!-- Arepa 3 -->
+      <article class="arepa" data-cat="queso">
+        <div class="info"><h3>Arepa de Jamon y Queso</h3><p>Queso fundido, Jamon de tu preferencia y mantequilla de la casa.</p></div>
+      <img class="fixed" src= "jamonqueso.jpg" alt="imagen de venta" style="width: 70; height: 70; border-radius: 30; object-fit: cover;"> 
+        <div class="price">$6.000</div>
+      </article>
+
+      <!-- Arepa 4 -->
+      <article class="arepa" data-cat="veg">
+        <div class="info"><h3>Arepa Vegetariana</h3><p>Champiñones, pimentón, aguacate y queso fresco.</p></div>
+      <img class="fixed" src="vegana.jpg" alt="imagen de venta" style="width: 40; height: 40; border-radius: 30; object-fit: cover;"> 
+      <div>
+        <div class="price">$10.000</div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div>©️ Rellena2 · Tel: 3154927546</div>
+      <div style="color:var(--muted)">Síguenos en redes para promociones</div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h3>Realizar pedido</h3>
+      <label>Nombre</label>
+      <input id="name" placeholder="Tu nombre">
+      <label>Selección</label>
+      <select id="choice">
+        <option>Arepa Desmechada - $6.000</option>
+        <option>Arepa Mixta - $7.500</option>
+        <option>Arepa de Jamon y Queso - $5.000</option>
+        <option>Arepa Vegetariana - $10.000</option>
+      </select>
+      <label>Dirección</label>
+      <input id="address" placeholder="Calle, Barrio">
+      <label>Observaciones</label>
+      <textarea id="notes" rows="3" placeholder="Sin cebolla / extra queso..."></textarea>
+      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:12px">
+        <button class="btn ghost" id="close">Cerrar</button>
+        <button class="btn primary" id="send">Enviar pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // filtros
+    document.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', ()=>{
+        const f = chip.dataset.filter
+        document.querySelectorAll('.arepa').forEach(a=>{
+          if(f==='all' || a.dataset.cat===f) a.style.display='flex'; else a.style.display='none'
+        })
+      })
+    })
+
+    // modal
+    const modal = document.getElementById('modal')
+    document.getElementById('open-order').addEventListener('click', ()=> modal.classList.add('open'))
+    document.getElementById('close').addEventListener('click', ()=> modal.classList.remove('open'))
+    window.addEventListener('click', (e)=>{ if(e.target===modal) modal.classList.remove('open') })
+
+    // enviar (simulado)
+    document.getElementById('send').addEventListener('click', ()=>{
+      const name = document.getElementById('name').value.trim()
+      const address = document.getElementById('address').value.trim()
+      if(!name || !address){ alert('Por favor completa nombre y dirección.'); return }
+      alert('Pedido enviado. Gracias, ' + name + '!')
+      modal.classList.remove('open')
+      // Aquí puedes agregar fetch() a tu API o integrarlo con un sistema de pedidos
+    })
+  </script>
+</body>
+</html>
+--
